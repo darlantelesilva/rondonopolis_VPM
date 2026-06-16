@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>MVP VPM - Rondonópolis</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f6f7f3;
+  color: #222;
+}
+header {
+  background: #31572c;
+  color: white;
+  padding: 28px 48px;
+}
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+header p {
+  margin: 8px 0 0 0;
+  font-size: 16px;
+}
+section {
+  padding: 32px 48px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card span {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 8px;
+}
+.card strong {
+  font-size: 22px;
+  color: #31572c;
+}
+.figuras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 24px;
+}
+.figuras img {
+  width: 100%;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.btn {
+  display: inline-block;
+  background: #31572c;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+footer {
+  padding: 24px 48px;
+  color: #777;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>MVP VPM - Rondonópolis/MT</h1>
+  <p>Valor Potencial de Mercado, uso agropecuário, áreas ambientais e custos de produção</p>
+</header>
+
+<section>
+  <h2>Sumário executivo</h2>
+  <div class="grid">
+<div class="card"><span>Quantidade de imóveis</span><strong>2.337,00</strong></div>
+<div class="card"><span>Área total dos imóveis (ha)</span><strong>461.395,35</strong></div>
+<div class="card"><span>Área de soja (ha)</span><strong>664.421,03</strong></div>
+<div class="card"><span>Área de milho (ha)</span><strong>612.746,21</strong></div>
+<div class="card"><span>Área de algodão (ha)</span><strong>20.240,66</strong></div>
+<div class="card"><span>Área de pastagem (ha)</span><strong>367.010,28</strong></div>
+<div class="card"><span>Área APP (ha)</span><strong>70.871,74</strong></div>
+<div class="card"><span>Área Reserva Legal (ha)</span><strong>213.524,93</strong></div>
+<div class="card"><span>Área AUR (ha)</span><strong>5.731,48</strong></div>
+<div class="card"><span>Diesel soja (L)</span><strong>49.831.577,42</strong></div>
+<div class="card"><span>Diesel milho (L)</span><strong>49.019.696,69</strong></div>
+<div class="card"><span>Diesel algodão (L)</span><strong>0,00</strong></div>
+<div class="card"><span>Diesel total (L)</span><strong>98.851.274,11</strong></div>
+<div class="card"><span>Lubrificante total (L)</span><strong>3.831.501,72</strong></div>
+<div class="card"><span>Custo soja - sementes</span><strong>140.983.031,83</strong></div>
+<div class="card"><span>Custo soja - fertilizantes/corretivos</span><strong>0,00</strong></div>
+<div class="card"><span>Custo soja - defensivos</span><strong>461.639.358,10</strong></div>
+<div class="card"><span>Custo soja - operações mecanizadas</span><strong>0,00</strong></div>
+<div class="card"><span>Custo soja - financeiras</span><strong>110.107.197,42</strong></div>
+<div class="card"><span>Custo milho - sementes</span><strong>226.244.541,18</strong></div>
+<div class="card"><span>Custo milho - fertilizantes/corretivos</span><strong>0,00</strong></div>
+<div class="card"><span>Custo milho - defensivos</span><strong>385.766.625,45</strong></div>
+<div class="card"><span>Custo milho - operações mecanizadas</span><strong>0,00</strong></div>
+<div class="card"><span>Custo milho - financeiras</span><strong>105.103.490,37</strong></div>
+<div class="card"><span>Custo algodão - sementes</span><strong>25.631,40</strong></div>
+<div class="card"><span>Custo algodão - fertilizantes/corretivos</span><strong>0,00</strong></div>
+<div class="card"><span>Custo algodão - defensivos</span><strong>348.440,89</strong></div>
+<div class="card"><span>Custo algodão - operações mecanizadas</span><strong>0,00</strong></div>
+<div class="card"><span>Custo algodão - financeiras</span><strong>85.743,98</strong></div>
+  </div>
+</section>
+
+<section>
+  <h2>Figuras principais</h2>
+  <div class="figuras">
+    <img src="../imagens/01_area_uso_agropecuario.png">
+    <img src="../imagens/02_areas_ambientais.png">
+    <img src="../imagens/03_diesel_lubrificante_por_cultura.png">
+    <img src="../imagens/04_custo_total_por_cultura.png">
+    <img src="../imagens/05_composicao_custos_por_cultura.png">
+    <img src="../imagens/06_composicao_percentual_custos.png">
+  </div>
+</section>
+
+<section>
+  <h2>Mapa interativo</h2>
+  <p>Mapa com os imóveis do CAR e popup detalhado por imóvel.</p>
+  <a class="btn" href="mapa_rondonopolis.html">Abrir mapa interativo</a>
+</section>
+
+<section>
+  <h2>Tabelas</h2>
+  <p>Arquivos disponíveis na pasta <b>tabelas</b>: base consolidada, sumário executivo, áreas, custos e diesel/lubrificante.</p>
+</section>
+
+<footer>
+  MVP gerado automaticamente em R para apresentação executiva.
+</footer>
+
+</body>
+</html>
+
